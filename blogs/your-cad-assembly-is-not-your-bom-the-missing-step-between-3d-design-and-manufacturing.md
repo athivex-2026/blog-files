@@ -5,12 +5,12 @@ title: >-
 slug: >-
   your-cad-assembly-is-not-your-bom-the-missing-step-between-3d-design-and-manufacturing
 date: '2026-12-27T08:15:34.447Z'
-updatedAt: '2026-12-27T08:15:34.447Z'
+updatedAt: '2026-12-27T09:05:21.613Z'
 updatedBy: athi Vex
 updatedByPhoto: >-
   https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c
 description: >-
-  Suggested SEO keyword: CAD assembly to BOM
+  CAD assembly to BOM
 
 
   Supporting keywords:
@@ -77,7 +77,7 @@ seoTitle: >-
   Your CAD Assembly Is Not Your BOM: The Missing Step Between 3D Design and
   Manufacturing
 seoDescription: >-
-  Suggested SEO keyword: CAD assembly to BOM
+  CAD assembly to BOM
 
 
   Supporting keywords:
@@ -141,7 +141,6 @@ seoKeywords:
 status: published
 ---
 
-
 ![1798359183319 Gemini Generated Image bf665e40713ac231](https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798359183319-Gemini_Generated_Image_bf665e40713ac231.jpeg)
 # Your CAD Assembly Is Not Your BOM: The Missing Step Between 3D Design and Manufacturing
 
@@ -172,7 +171,7 @@ For **OEM manufacturers** and **PLM implementation consultants**, this messy han
 A true Engineering Bill of Materials (EBOM) defines the functional design intent of a product. A raw CAD tree, by contrast, is a visual modeling tree. That distinction matters when converting **STEP to EBOM**:
 
 | Characteristic | Raw CAD / STEP Tree | Proper EBOM (Engineering Structure) |
-| :--- | :--- | :--- |
+
 | **Primary Purpose** | 3D geometry, mates, and interference checking | Functional product definition & revision control |
 | **Part Identification** | Often tied to CAD filenames or vendor exports | Standardized, governed part numbering |
 | **Purchased / Off-the-Shelf** | May include internal sub-bodies or fasteners | Treated as discrete line items with buy intent |
