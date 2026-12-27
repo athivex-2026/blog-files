@@ -106,5 +106,48 @@
       "systems"
     ],
     "status": "published"
+  },
+  {
+    "title": "Stop Wrestling With Spreadsheets: Turn 3D STEP Files into Structured BOMs on Day 1 with BOMMaestro",
+    "slug": "stop-wrestling-with-spreadsheets-turn-3d-step-files-into-structured-boms-on-day-1-with-bommaestro",
+    "date": "2026-12-27T08:08:44.671Z",
+    "updatedAt": "2026-12-27T08:08:44.671Z",
+    "updatedBy": "athi Vex",
+    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
+    "description": "In discrete hardware manufacturing, getting from a 3D CAD assembly to a clean, production-ready Bill of Materials (BOM) is often one of the slowest and most err",
+    "tags": [
+      "bommaestro",
+      "athivex",
+      "billofmaterials",
+      "steptobom",
+      "cad",
+      "plm",
+      "hardwareengineering",
+      "manufacturing",
+      "ebom",
+      "mbom",
+      "servicebom",
+      "productdevelopment",
+      "engineeringexcellence",
+      "industry40",
+      "onpremise"
+    ],
+    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798358784794-Gemini_Generated_Image_fd3795450b994777.jpeg",
+    "canonical": "https://athivex.com//blog/stop-wrestling-with-spreadsheets-turn-3d-step-files-into-structured-boms-on-day-1-with-bommaestro",
+    "seoTitle": "Stop Wrestling With Spreadsheets: Turn 3D STEP Files into Structured BOMs on Day 1 with BOMMaestro",
+    "seoDescription": "In discrete hardware manufacturing, getting from a 3D CAD assembly to a clean, production-ready Bill of Materials (BOM) is often one of the slowest and most err",
+    "seoKeywords": [
+      "bommaestro",
+      "athivex",
+      "step",
+      "engineering",
+      "manufacturing",
+      "teams",
+      "files",
+      "boms",
+      "ebom",
+      "mbom"
+    ],
+    "status": "published"
   }
 ]
