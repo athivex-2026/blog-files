@@ -471,5 +471,45 @@
       "check"
     ],
     "status": "published"
+  },
+  {
+    "title": "Why procurement can't read your CAD tree",
+    "slug": "why-procurement-can-t-read-your-cad-tree",
+    "date": "2026-12-28T13:22:13.899Z",
+    "updatedAt": "2026-12-28T13:22:13.899Z",
+    "updatedBy": "athi Vex",
+    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
+    "description": "Why a CAD tree is not an EBOM\nAn Engineering Bill of Materials (EBOM) defines what the product is. A CAD tree records how the model was put together. The two answer different questions:\n- \n**Purpose:** the CAD tree positions geometry. The EBOM defines the product for costing, change control and release.\n- \n**Part identity:** the CAD tree often relies on file names. The EBOM needs governed part numbers.\n- \n**Purchased items:** the CAD tree may show a supplier's internal parts. The EBOM shows one item to buy.\n- \n**Quantities:** the CAD tree counts whatever was modelled. The EBOM must state what one finished unit needs.",
+    "tags": [
+      "contact",
+      "bommaestro",
+      "athivex",
+      "billofmaterials",
+      "steptobom",
+      "ebom",
+      "mbom",
+      "servicebom",
+      "cad",
+      "plm",
+      "hardwareengineering",
+      "manufacturing"
+    ],
+    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798452902014-1-step-to-plm-bom-guide.png",
+    "canonical": "https://athivex.com//blog/why-procurement-can-t-read-your-cad-tree",
+    "seoTitle": "Why a CAD tree is not an EBOM",
+    "seoDescription": "#BOMMaestro #ATHIVEX #BillOfMaterials #STEPtoBOM #EBOM #MBOM #ServiceBOM #CAD #PLM #HardwareEngineering #Manufacturing",
+    "seoKeywords": [
+      "parts",
+      "tree",
+      "ebom",
+      "part",
+      "names",
+      "bommaestro",
+      "items",
+      "assemblies",
+      "assembly",
+      "mbom"
+    ],
+    "status": "published"
   }
 ]
