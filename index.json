@@ -428,5 +428,46 @@
       "reprinted"
     ],
     "status": "published"
+  },
+  {
+    "title": "The Model Is Ready. Why Is Everyone Still Looking at Screenshots?",
+    "slug": "the-model-is-ready-why-is-everyone-still-looking-at-screenshots",
+    "date": "2026-12-28T10:30:58.863Z",
+    "updatedAt": "2026-12-28T10:30:58.863Z",
+    "updatedBy": "athi Vex",
+    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
+    "description": "A designer finishes an assembly of four hundred parts. The buyer, the production engineer and the supplier all need to understand it. So the designer takes six ",
+    "tags": [
+      "jatayu3d",
+      "athivex",
+      "cadviewer",
+      "3dviewer",
+      "step",
+      "jt",
+      "iges",
+      "designreview",
+      "webgl",
+      "engineeringcollaboration",
+      "productdevelopment",
+      "manufacturing",
+      "engineeringeducation"
+    ],
+    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798453753350-5-everyone-sees-the-model-jatayu.png",
+    "canonical": "https://athivex.com//blog/the-model-is-ready-why-is-everyone-still-looking-at-screenshots",
+    "seoTitle": "Visualization is needed for whole organization for better understanding",
+    "seoDescription": "A designer finishes an assembly of four hundred parts. The buyer, the production engineer and the supplier all need to understand it. So the designer takes six ",
+    "seoKeywords": [
+      "jatayu",
+      "model",
+      "viewer",
+      "professional",
+      "supplier",
+      "comments",
+      "edition",
+      "student",
+      "need",
+      "production"
+    ],
+    "status": "published"
   }
 ]
