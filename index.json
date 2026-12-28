@@ -510,5 +510,45 @@
       "needs"
     ],
     "status": "published"
+  },
+  {
+    "title": "From CAD Design to BOM Without Creating the Same Part Twice",
+    "slug": "from-cad-design-to-bom-without-creating-the-same-part-twice",
+    "date": "2026-12-28T12:00:27.940Z",
+    "updatedAt": "2026-12-28T12:00:27.940Z",
+    "updatedBy": "athi Vex",
+    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
+    "description": "A design arrives from CAD with a bolt the company has stocked for years. Under a new name, it gets a new part number. Now there are two records, two purchase li",
+    "tags": [
+      "plm",
+      "bom",
+      "cadtobom",
+      "stepfiles",
+      "partreuse",
+      "duplicateparts",
+      "engineeringbom",
+      "productdevelopment",
+      "manufacturing",
+      "prodatiq",
+      "bommaestro",
+      "athivex"
+    ],
+    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798459205683-cad_design_to_bom_process.png",
+    "canonical": "https://athivex.com//blog/from-cad-design-to-bom-without-creating-the-same-part-twice",
+    "seoTitle": "From CAD Design to BOM Without Creating the Same Part Twice",
+    "seoDescription": "A design arrives from CAD with a bolt the company has stocked for years. Under a new name, it gets a new part number. Now there are two records, two purchase li",
+    "seoKeywords": [
+      "parts",
+      "part",
+      "design",
+      "engineer",
+      "existing",
+      "prodatiq",
+      "step",
+      "assembly",
+      "process",
+      "check"
+    ],
+    "status": "published"
   }
 ]
