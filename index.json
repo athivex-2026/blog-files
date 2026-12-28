@@ -187,45 +187,6 @@
     "status": "published"
   },
   {
-    "title": "STEP to PLM BOM: EBOM, MBOM & Service BOM Guide",
-    "slug": "step-to-plm-bom-ebom-mbom-service-bom-guide",
-    "date": "2026-12-27T09:15:40.156Z",
-    "updatedAt": "2026-12-27T09:15:40.156Z",
-    "updatedBy": "athi Vex",
-    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
-    "description": "The design is approved, the interference checks pass and the STEP file is on the server. Then procurement asks a simple question: \"What exactly do we need to bu",
-    "tags": [
-      "bommaestro",
-      "athivex",
-      "billofmaterials",
-      "steptobom",
-      "ebom",
-      "mbom",
-      "servicebom",
-      "cad",
-      "plm",
-      "hardwareengineering",
-      "manufacturing"
-    ],
-    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798362767707-Gemini_Generated_Image_637b21dc33742889.jpeg",
-    "canonical": "https://athivex.com//blog/step-to-plm-bom-ebom-mbom-service-bom-guide",
-    "seoTitle": "Why Raw CAD Assemblies Break Downstream",
-    "seoDescription": "The design is approved, the interference checks pass and the STEP file is on the server. Then procurement asks a simple question: \"What exactly do we need to bu",
-    "seoKeywords": [
-      "parts",
-      "tree",
-      "ebom",
-      "part",
-      "names",
-      "items",
-      "file",
-      "assemblies",
-      "bommaestro",
-      "assembly"
-    ],
-    "status": "published"
-  },
-  {
     "title": "The Drawing Was Updated. So Why Did We Build the Old Part?",
     "slug": "the-drawing-was-updated-so-why-did-we-build-the-old-part",
     "date": "2026-12-27T09:26:14.412Z",
@@ -345,46 +306,6 @@
       "electronics",
       "designed",
       "today"
-    ],
-    "status": "published"
-  },
-  {
-    "title": "STEP to PLM BOM: EBOM, MBOM & Service BOM Guide",
-    "slug": "step-to-plm-bom-ebom-mbom-service-bom-guide",
-    "date": "2026-12-28T10:16:40.848Z",
-    "updatedAt": "2026-12-28T10:16:40.848Z",
-    "updatedBy": "athi Vex",
-    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
-    "description": "a CAD assembly is organised for geometry, not for manufacturing.",
-    "tags": [
-      "contact",
-      "bommaestro",
-      "athivex",
-      "billofmaterials",
-      "steptobom",
-      "ebom",
-      "mbom",
-      "servicebom",
-      "cad",
-      "plm",
-      "hardwareengineering",
-      "manufacturing"
-    ],
-    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798452902014-1-step-to-plm-bom-guide.png",
-    "canonical": "https://athivex.com//blog/step-to-plm-bom-ebom-mbom-service-bom-guide",
-    "seoTitle": "STEP to PLM BOM: EBOM, MBOM & Service BOM Guide",
-    "seoDescription": "a CAD assembly is organised for geometry, not for manufacturing.",
-    "seoKeywords": [
-      "parts",
-      "tree",
-      "ebom",
-      "part",
-      "names",
-      "bommaestro",
-      "items",
-      "assemblies",
-      "assembly",
-      "mbom"
     ],
     "status": "published"
   },
