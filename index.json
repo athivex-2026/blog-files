@@ -594,5 +594,46 @@
       "reviewer"
     ],
     "status": "published"
+  },
+  {
+    "title": "PLM With the Network Cable Unplugged",
+    "slug": "plm-with-the-network-cable-unplugged",
+    "date": "2026-12-30T10:06:08.975Z",
+    "updatedAt": "2026-12-30T10:06:08.975Z",
+    "updatedBy": "athi Vex",
+    "updatedByPhoto": "https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c",
+    "description": "An engineer proposes a new seal material for a pump. An AI assistant reads the change and, moments later, lists the affected assemblies, the stock on hand and t",
+    "tags": [
+      "prodatiqplm",
+      "athivex",
+      "artificialintelligence",
+      "engineeringchange",
+      "impactanalysis",
+      "changemanagement",
+      "eco",
+      "plm",
+      "humanintheloop",
+      "responsibleai",
+      "qualitymanagement",
+      "aerospace",
+      "manufacturing"
+    ],
+    "cover": "https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798625115429-9-plm-with-network-cable-unplugged.png",
+    "canonical": "https://athivex.com//blog/plm-with-the-network-cable-unplugged",
+    "seoTitle": "PLM With the Network Cable Unplugged",
+    "seoDescription": "An engineer proposes a new seal material for a pump. An AI assistant reads the change and, moments later, lists the affected assemblies, the stock on hand and t",
+    "seoKeywords": [
+      "change",
+      "assistant",
+      "prodatiq",
+      "impact",
+      "record",
+      "draft",
+      "approval",
+      "prepare",
+      "missing",
+      "person"
+    ],
+    "status": "published"
   }
 ]
