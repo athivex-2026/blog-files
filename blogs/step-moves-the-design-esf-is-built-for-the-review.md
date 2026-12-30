@@ -2,7 +2,7 @@
 title: STEP Moves the Design. ESF Is Built for the Review.
 slug: step-moves-the-design-esf-is-built-for-the-review
 date: '2026-12-30T09:49:04.210Z'
-updatedAt: '2026-12-30T09:49:04.210Z'
+updatedAt: '2026-12-30T09:52:27.987Z'
 updatedBy: athi Vex
 updatedByPhoto: >-
   https://lh3.googleusercontent.com/a/ACg8ocIMeEw0dphZ6QUr3wUhYtuZSSeWWo3IcZ5Z_tW_OIxhuZAhqQ=s96-c
@@ -50,7 +50,6 @@ status: published
 ---
 
 ![1798623982079 7 esf 3d format for review](https://raw.githubusercontent.com/athivex-2026/blog-files/main/assets/images/1798623982079-7-esf-3d-format-for-review.png)
-## Good formats, different jobs
 
 A supplier opens your 3D model and sees a tolerance note floating near two parts. Which part does it belong to? The software highlights one of them. The supplier trusts it and quotes accordingly.
 
